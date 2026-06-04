@@ -4,12 +4,12 @@ Investigates Out-Of-Memory (OOM) behavior with `System.Threading.Channels` in .N
 
 ## Experiments
 
-| # | Description | Channel | Expected |
-|---|-------------|---------|----------|
-| 1 | Large value type (4KB inline struct) | Unbounded | OOM — uncatchable? |
-| 2 | Large reference type (byte[4KB]) | Unbounded | OOM — catchable |
-| 3 | Small value type (int, 4 bytes) | Unbounded | OOM from segment allocations |
-| 4 | Large value type (4KB) | Bounded(16) | No OOM — backpressure |
+| # | Description | Channel |
+|---|-------------|---------|
+| 1 | Large value type (4KB inline struct) | Unbounded |
+| 2 | Large reference type (byte[4KB]) | Unbounded |
+| 3 | Small value type (int, 4 bytes) | Unbounded |
+| 4 | Large value type (4KB) | Bounded(16) |
 
 ## Run locally
 
